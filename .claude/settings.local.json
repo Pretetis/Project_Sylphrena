@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"from syl.config import ANTHROPIC_KEY, DEFAULT_MODEL; print\\(f'Key: ...{ANTHROPIC_KEY[-8:]}'\\); print\\(f'Model: {DEFAULT_MODEL}'\\)\")",
+      "Bash(python -m pip install -r /c/Users/Microns/Desktop/Project_Sylphrena/requirements.txt)",
+      "Bash(python -c ':*)",
+      "Bash(python -X utf8 -c ':*)"
+    ]
+  }
+}
